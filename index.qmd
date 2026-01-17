@@ -1,0 +1,27 @@
+---
+title: "My First Real Math Post"
+date: 2026-01-17
+categories: [calculus]
+---
+THIS IS A TEST
+Today I am starting my real math blog.
+
+Here is a limit:
+
+$$
+\lim_{x \to 0} \frac{\sin x}{x} = 1
+$$
+
+This is why it is important...
+For this purpose, we consider a function say $f(x)=\tan(\sin x)$ then what could be the limit of 
+$$
+\lim_{x\to +\infty} f(x) 
+$$
+for this document we have to consider some of the most $\sin \mapsto x$
+
+
+in the field of mathematics, not consider the following volltera integral equation that is
+$$
+g(s)=f(s)+\int_0^s \sin(ts)g(t)dt
+$$
+

@@ -1,0 +1,13 @@
+---
+title: About Me
+---
+
+Hi, I am a mathematics student.
+
+I created this blog to share:
+- My study notes  
+- Interesting math ideas  
+- Problem solving approaches  
+
+You can contact me at: your@email.com
+
